@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#7B1E3B" />
+  <meta name="description" content="፳፯ • 27 Church Community Management System PWA - Contributions, Chat, Hymns & Media, Member & Admin Management." />
+  <title>፳፯ • 27 | የቤተ ክርስቲያን ማኅበረሰብ ሥርዓት</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/jpeg" href="/icons/app-icon.jpg" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner hidden" role="status">
+    <span data-i18n="offlineBanner">You are currently offline. Cached content is shown.</span>
+  </div>
+
+  <div id="update-banner" class="update-banner hidden" role="alert">
+    <span id="update-banner-text">New app update is available!</span>
+    <div style="display:flex;gap:0.45rem;align-items:center;">
+      <button class="btn btn-secondary btn-sm" id="update-now-btn">Update Now</button>
+    </div>
+  </div>
+
+  <div id="app" class="app-shell">
+    <div class="loading-screen">
+      <div class="spinner"></div>
+      <p>Loading Church Community PWA...</p>
+    </div>
+  </div>
+
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+  <div id="toast-root" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

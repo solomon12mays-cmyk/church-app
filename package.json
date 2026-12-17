@@ -1,0 +1,13 @@
+{
+  "name": "church-community-pwa",
+  "version": "1.1.0",
+  "description": "Bilingual (Amharic & English) Church Community Management System PWA with Contributions, Chat, Media/Hymns, Member Management, and Admin Dashboard.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/app.test.js"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
